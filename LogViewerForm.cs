@@ -119,5 +119,10 @@ namespace LogViewer
             }
             base.WndProc(ref m);
         }
+
+        private void textFilter_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
